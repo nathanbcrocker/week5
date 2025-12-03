@@ -1,0 +1,13 @@
+.DS_Store
+images/
+.ipynb_checkpoints
+*.zip
+monet_cyclegan_full.ipynb
+monet_generator/
+monet_images/
+monet_jpg/
+monet_tfrec/
+photo_jpg/
+photo_tfrec/
+previews/
+working/
